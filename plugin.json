@@ -1,0 +1,21 @@
+{
+  "name": "task-progress",
+  "displayName": "实时任务进度",
+  "description": "Real-time per-conversation task checklist and global multi-session progress panel for Google Antigravity, with drag reorder, inline editing, AI change-sync closure, safe local file opening, and undo.",
+  "version": "1.4.0",
+  "author": {
+    "name": "Leosheepzhz",
+    "url": "https://github.com/Leosheepzhz"
+  },
+  "homepage": "https://github.com/Leosheepzhz/task-progress#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Leosheepzhz/task-progress.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开右侧任务进度面板，查看当前会话任务清单",
+    "创建一个绑定当前会话的分阶段任务板来推进目标",
+    "清空当前任务板中已完成的步骤并汇总剩余待办"
+  ]
+}

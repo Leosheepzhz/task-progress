@@ -1,0 +1,28 @@
+{
+  "name": "antigravity-task-progress-server",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Leosheepzhz",
+  "description": "Local MCP App server for Google Antigravity real-time task checklist and progress panel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leosheepzhz/task-progress.git"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "build": "node build-ui.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

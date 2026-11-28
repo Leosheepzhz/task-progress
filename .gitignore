@@ -1,0 +1,10 @@
+node_modules/
+server/node_modules/
+.DS_Store
+Thumbs.db
+*.tgz
+*.log
+*.tmp
+*.corrupt.*
+.env
+.env.*
